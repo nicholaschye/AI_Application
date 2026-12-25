@@ -1,0 +1,5 @@
+.venv/
+venv/
+photos/
+attendance.csv
+__pycache__/
